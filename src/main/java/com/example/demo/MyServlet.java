@@ -30,4 +30,16 @@ public class MyServlet extends HttpServlet{
         out.println("<h1>Hello, World!</h1>");
     }
 
+    //두가지 외에도 재정의할 수 있는 메서드 - doPut/doDelete
+    // @Override
+    // protected void doPut(HttpServletRequest req, HttpServletResponse resp) throws ServletException, IOException {
+    //     // TODO Auto-generated method stub
+    //     super.doPut(req, resp);
+    // }
+    // @Override
+    // protected void doDelete(HttpServletRequest req, HttpServletResponse resp) throws ServletException, IOException {
+    //     // TODO Auto-generated method stub
+    //     super.doDelete(req, resp);
+    // }
+
 }
